@@ -1,0 +1,1 @@
+Welcome to the Java_basic_course_by_Samuraj_Programowania wiki!
